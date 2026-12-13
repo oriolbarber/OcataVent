@@ -124,7 +124,38 @@
      "n": 13
     }
    }
+  },
+  {
+   "data": "2026-12-13",
+   "loc": "badalona",
+   "estacio": "Badalona",
+   "n": 13,
+   "vent": 2.3,
+   "dir": 338,
+   "tipus": "calma",
+   "models": {
+    "auto": {
+     "mae": 2.26,
+     "n": 13
+    },
+    "arome": {
+     "mae": 3.56,
+     "n": 13
+    },
+    "ecmwf": {
+     "mae": 1.6,
+     "n": 13
+    },
+    "icon": {
+     "mae": 2.26,
+     "n": 13
+    },
+    "ukmo": {
+     "mae": 1.3,
+     "n": 13
+    }
+   }
   }
  ],
- "actualitzat": "2026-12-10T20:49:37.749Z"
+ "actualitzat": "2026-12-13T21:21:28.037Z"
 }
